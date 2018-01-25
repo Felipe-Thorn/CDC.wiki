@@ -1,5 +1,3 @@
-# CMake
-
 ## What is CMake
 
 ## Installing CMake
