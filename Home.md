@@ -1,14 +1,14 @@
 # CDC
 A Continuous Delivery set of tools for C language
 
-##The Walking Skeleton
+## The Walking Skeleton
 
-###GitHub
+### GitHub
 
-###Travis CI
+### Travis CI
 
-###CMake
+### CMake
 
-###CTest
+### CTest
 
-###CoverityScan
+### CoverityScan
