@@ -1,5 +1,3 @@
-# GitHub
-
 ## What is GitHub
 
 ## The use of GitHub
